@@ -1,7 +1,7 @@
 {
   "app-id": "page.codeberg.friedrich.DND-Dice-Roller",
   "runtime": "org.freedesktop.Platform",
-  "runtime-version": "24.08",
+  "runtime-version": "25.08",
   "sdk": "org.freedesktop.Sdk",
   "sdk-extensions": ["org.freedesktop.Sdk.Extension.rust-stable"],
   "base": "com.system76.Cosmic.BaseApp",
@@ -37,16 +37,17 @@
       "build-commands": [
         "cargo --offline fetch --manifest-path Cargo.toml --verbose",
         "cargo --offline build --release --verbose",
-        "install -Dm0755 ./target/release/dnd_dice_roller /app/bin/dnd_dice_roller",
-        "install -Dm0644 ./res/page.codeberg.friedrich.DND-Dice-Roller.desktop /app/share/applications/page.codeberg.friedrich.DND-Dice-Roller.desktop",
-        "install -Dm0644 ./res/page.codeberg.friedrich.DND-Dice-Roller.metainfo.xml /app/share/metainfo/page.codeberg.friedrich.DND-Dice-Roller.metainfo.xml",
-        "install -Dm0644 ./res/icons/hicolor/scalable/apps/page.codeberg.friedrich.DND-Dice-Roller.svg /app/share/icons/hicolor/scalable/apps/page.codeberg.friedrich.DND-Dice-Roller.svg"
+        "install -Dm0755 ./target/release/dnd_dice_roller -t /app/bin/",
+        "install -Dm0644 ./res/${FLATPAK_ID}.desktop -t /app/share/applications/",
+        "install -Dm0644 ./res/${FLATPAK_ID}.metainfo.xml -t /app/share/metainfo/",
+        "install -Dm0644 ./res/icons/hicolor/scalable/apps/${FLATPAK_ID}.svg -t /app/share/icons/hicolor/scalable/apps/"
       ],
       "sources": [
         {
           "type": "git",
           "url": "https://codeberg.org/Friedrich/dnd-dice-roller.git",
-          "tag": "v0.2.2.1"
+          "tag": "v0.2.2.1",
+          "commit": "cc14437ec4f4210c09a9f1f7b3302ceeaeb128b6"
         },
         "cargo-sources.json"
       ]
