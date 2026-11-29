@@ -1,7 +1,7 @@
 {
   "app-id": "page.codeberg.friedrich.DND-Dice-Roller",
   "runtime": "org.freedesktop.Platform",
-  "runtime-version": "25.08",
+  "runtime-version": "26.08",
   "sdk": "org.freedesktop.Sdk",
   "sdk-extensions": ["org.freedesktop.Sdk.Extension.rust-stable"],
   "base": "com.system76.Cosmic.BaseApp",
@@ -46,8 +46,8 @@
         {
           "type": "git",
           "url": "https://codeberg.org/Friedrich/dnd-dice-roller.git",
-          "tag": "v0.2.2.1",
-          "commit": "cc14437ec4f4210c09a9f1f7b3302ceeaeb128b6"
+          "tag": "v0.2.3",
+          "commit": "63684fa578d6f9f9d734c742be95912b498cb050"
         },
         "cargo-sources.json"
       ]
